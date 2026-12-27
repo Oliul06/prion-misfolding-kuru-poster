@@ -8,4 +8,4 @@
 A scientific poster analyzing the molecular mechanisms of prion protein misfolding, conformational transition, and the resulting structural pathology driving Kuru disease.
 
 ## Files
-- (your-poster-file.pdf)
+- [Download Poster (PDF)](your-poster-file.pdf)
